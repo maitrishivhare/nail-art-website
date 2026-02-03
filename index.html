@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 1 - Responsive Landing Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            padding-top: 70px;
+        }
+
+        /* NAVBAR */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 15px 30px;
+            background: black;
+            transition: 0.3s;
+            z-index: 1000;
+        }
+
+        #navbar.scrolled {
+            background-color: black;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: pink;
+        }
+
+        /* SECTIONS */
+        section {
+           height: 100vh;
+           display: flex;
+           align-items: center;
+           justify-content: center;
+           text-align: center;
+           font-size: 30px;
+           position: relative;
+           scroll-margin-top: 80px;
+        }
+
+        #home {
+           background-image: url("nailart.jpg");
+           background-size: cover;
+           background-position: center;
+           background-repeat: no-repeat;
+        }
+        #home::before {
+           content: "";
+           position: absolute;
+           insert: 0;
+           background: rgba(0, 0, 0, 0.35);
+        }
+        .home-content {
+           position: relative;
+           z-index: 2;
+           color: black;
+        }
+        #about { background: #f4f4f4; }
+        #services { background: #ddd; }
+        #contact { background: #bbb; }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+            }
+        }
+        .book-btn {
+           padding: 16px 40px;
+           font-size: 20px;
+           background-color: #ff4d6d;
+           color: white;
+           border: none;
+           border-radius: 8px;
+           cursor: pointer;
+           margin-top: 20px;
+           transition: all 0.3s ease;
+        }
+
+        .book-btn:hover {
+           background-color: #6a0572;
+           transform: scale(1.05);
+        }
+        
+        /* ABOUT TWO COLUMN */
+
+        .about-wrapper {
+          max-width: 1100px;
+          margin: auto;
+          padding: 40px;
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 40px;
+          align-items: center;
+        }
+
+        .about-image img {
+          width: 100%;
+          border-radius: 20px;
+          box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .about-content h2 {
+          margin-bottom: 15px;
+        }
+
+        .about-content p {
+          margin: 15px 0;
+          line-height: 1.6;
+        }
+
+        .about-features {
+          margin-top: 20px;
+          display: flex;
+          gap: 20px;
+          flex-wrap: wrap;
+        }
+
+        .about-features span {
+          background: white;
+          padding: 10px 15px;
+          border-radius: 20px;
+          box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 700px) {
+         .about-wrapper {
+           grid-template-columns: 1fr;
+           text-align: center;
+         }
+        }
+
+/* ABOUT SECTION */
+
+#about {
+  background: #f7f7f7;
+}
+
+.about-wrapper {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.about-content h2 {
+  margin-bottom: 15px;
+}
+
+.about-content p {
+  margin: 15px 0;
+  line-height: 1.6;
+  font-size: 17px;
+}
+
+.about-features {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.about-features span {
+  background: white;
+  padding: 10px 15px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .about-wrapper {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+
+
+         /* SERVICES SECTION */
+
+        .services-container {
+         max-width: 1500px;
+         margin: auto;
+         padding: 100px 40px;
+        }
+
+        .services-grid {
+         display: grid;
+         grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+         gap: 25px;
+         margin-top: 40px;
+        }
+
+        .service-card {
+         background: white;
+         padding: 45px 25px;
+         border-radius: 15px;
+         box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+         transition: all 0.3s ease;
+        }
+
+        .service-card h3 {
+         margin: 15px 0;
+        }
+
+        .service-card p {
+         font-size: 16px;
+        }
+
+        .service-card:hover {
+         transform: translateY(-8px);
+        }
+        #services {
+         background-image: url("services-bg.webp");
+         background-size: cover;
+         background-position: center;
+         background-repeat: no-repeat;
+         
+        }
+        /* CONTACT SECTION */
+
+        #contact {
+         background: #f4f4f4;
+        }
+
+        .contact-container {
+         max-width: 1000px;
+         margin: auto;
+         padding: 40px;
+        }
+
+        .contact-wrapper {
+         display: grid;
+         grid-template-columns: 1fr 1fr;
+         gap: 40px;
+         margin-top: 30px;
+        }
+
+        .contact-info h3 {
+         margin-bottom: 15px;
+        }
+
+        .contact-info p {
+         margin: 10px 0;
+         font-size: 16px;
+        }
+
+        .contact-note {
+         margin-top: 20px;
+         font-style: italic;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+         width: 100%;
+         padding: 12px;
+         margin-bottom: 15px;
+         border-radius: 6px;
+         border: 1px solid #ccc;
+        }
+
+        .contact-form button {
+         padding: 12px 25px;
+         background: #ff4d6d;
+         color: white;
+         border: none;
+         border-radius: 6px;
+         cursor: pointer;
+        }
+
+        .contact-form button:hover {
+         background: #e63950;
+        }
+
+        /* Mobile responsive */
+        @media (max-width: 600px) {
+         .contact-wrapper {
+          grid-template-columns: 1fr;
+        }
+      }
+#services {
+  display: block;
+  width: 100%;
+}
+
+#contact {
+  display: block;
+  width: 100%;
+  margin-top: 100px;
+}
+
+    </style>
+</head>
+
+<body>
+
+<nav id="navbar">
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home">
+    <div class="home-content">
+        <h1>Nail Art Studio</h1>
+        <p>Beauty begins at your fingertips</p>
+        <button class="book-btn">Book Now</button>
+    </div>
+</section>
+
+<section id="about">
+  <div class="about-wrapper">
+
+    <!-- Left Image -->
+    <div class="about-image">
+      <img src="pinterest.jpg" alt="Nail Art">
+    </div>
+
+    <!-- Right Content -->
+    <div class="about-content">
+      <h2>About Us</h2>
+
+      <p>
+        Welcome to <strong>Nail Art Studio</strong>, where creativity meets elegance.
+        We specialize in modern nail designs, classic manicures, and personalized nail art
+        that reflects your unique style.
+      </p>
+
+      <p>
+        Our professional artists use high-quality products and hygienic techniques to ensure
+        beautiful, long-lasting results. Whether it’s a casual look or a special occasion,
+        we make your nails shine.
+      </p>
+
+      <div class="about-features">
+        <p>✨ Premium Products</p>
+        <p>✏️ Expert Artists</p>
+        <p>🌸 Hygienic Care</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="services">
+  <div class="services-container">
+    <h2>Our Services</h2>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        💅
+        <h3>Manicure</h3>
+        <p>Classic and modern manicures for clean, beautiful hands.</p>
+      </div>
+
+      <div class="service-card">
+        🎨
+        <h3>Nail Art</h3>
+        <p>Custom designs, patterns, and creative nail styles.</p>
+      </div>
+
+      <div class="service-card">
+        ✨
+        <h3>Gel Polish</h3>
+        <p>Long-lasting gel colors with glossy professional finish.</p>
+      </div>
+
+      <div class="service-card">
+        🌸
+        <h3>Pedicure</h3>
+        <p>Relaxing pedicure treatments for healthy feet.</p>
+      </div>
+
+    </div>
+  </div>
+<section id="contact">
+  <div class="contact-container">
+    <h2>Contact Us</h2>
+
+    <div class="contact-wrapper">
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <p>📍 Pune, Maharashtra</p>
+        <p>📞 +91 98765 43210</p>
+        <p>✉️ nailartstudio@gmail.com</p>
+
+        <p class="contact-note">
+          We’d love to hear from you! Book your appointment or ask us anything.
+        </p>
+      </div>
+
+      <!-- Contact Form -->
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="4"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+
+    </div>
+  </div>
+</section>
+<script>
+    window.addEventListener("scroll", function () {
+        let navbar = document.getElementById("navbar");
+        if (window.scrollY > 50) {
+            navbar.classList.add("scrolled");
+        } else {
+            navbar.classList.remove("scrolled");
+        }
+    });
+</script>
+
+</body>
+</html>
