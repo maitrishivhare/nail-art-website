@@ -323,6 +323,70 @@
   width: 100%;
   margin-top: 100px;
 }
+/* ---------- Mobile Responsive Fix ---------- */
+@media (max-width: 768px) {
+
+  /* Navbar spacing */
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* Hero / top section */
+  .hero,
+  .about-container,
+  .contact-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .hero img,
+  .about-container img {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  /* Services cards */
+  .services-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0 15px;
+  }
+
+  .service-card {
+    width: 100%;
+  }
+
+  /* Contact section */
+  .contact-container {
+    gap: 20px;
+  }
+
+  .contact-left,
+  .contact-right {
+    width: 100%;
+  }
+
+  .contact-right input,
+  .contact-right textarea {
+    width: 100%;
+  }
+
+  /* Headings size */
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+}
 
     </style>
 </head>
