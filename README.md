@@ -1,26 +1,23 @@
 Nail Art Studio Website
-A responsive and modern Nail Art Studio landing page built using HTML, CSS, and JavaScript.
-This project represents a clean and elegant beauty salon website with structured sections and smooth navigation.
-
-Live Demo
-Live Website:
+A responsive and elegant Nail Art Studio landing page built using HTML, CSS, and JavaScript.
+This project showcases a modern beauty salon website with smooth navigation and a clean UI design.
+🌐 Live Demo
+🔗 Live Website:
 https://maitrishivhare.github.io/nail-art-website/
-
-Features
-1.Responsive Home section with hero banner
-2.About Us section
-3.Services section (Manicure, Nail Art, Gel Polish, Pedicure)
-4.Contact section with form validation
-5.Clean and modern UI design
-6.Smooth navigation bar
-7.Basic JavaScript validation for required fields
-8.Fully responsive layout for different screen sizes
-
-Technologies Used
-HTML5 – Structure and content
-CSS3 – Styling and responsive design
+✨ Features
+🏠 Responsive Home Section with Hero Banner
+👩‍🎨 About Us Section
+💅 Services Section (Manicure, Nail Art, Gel Polish, Pedicure)
+📞 Contact Section with Form Validation
+🎨 Modern & Elegant UI Design
+📱 Fully Responsive Layout
+🔗 Smooth Navigation Bar
+✅ Basic JavaScript Form Validation
+🛠️ Technologies Used
+HTML5 – Structure of the website
+CSS3 – Styling and responsiveness
 JavaScript – Form validation and interactivity
-Project Structure
+📂 Project Structure
 nail-art-website/
 │
 ├── index.html
@@ -28,32 +25,37 @@ nail-art-website/
 ├── pinterest.jpg
 └── services-bg.webp
 
-Sections Overview
-Home
-Landing section with tagline and call-to-action button.
-About
-Information about the Nail Art Studio and its services.
-Services
+📸 Sections Overview
+🏠 Home
+Attractive landing section with tagline and "Book Now" button.
+👩‍🎨 About Us
+Information about the Nail Art Studio and its premium services.
+💅 Services
 Manicure
 Nail Art
 Gel Polish
 Pedicure
-Contact
-Includes a contact form with:
+📞 Contact
+Contact form with:
 Name
 Email
 Message
-JavaScript is used for basic form validation.
+Includes required field validation using JavaScript.
 
-How to Run Locally
+🚀 How to Run Locally
 Clone the repository:
 git clone https://github.com/maitrishivhare/nail-art-website.git
-Open the project folder.
-Open index.html in your browser.
-
-Author
+Open the folder.
+Double click on index.html to open in browser.
+👩‍💻 Author
 Maitri Shivhare
-Front-End Web Developer
+💼 Web Developer
 
-Purpose of This Project
-This project was developed to strengthen front-end development skills, practice responsive design, and build a portfolio-ready landing page using core web technologies.
+📌 Purpose of This Project
+This project was created to:
+Practice front-end web development
+Improve responsive design skills
+Build a portfolio-ready landing page
+Understand layout structuring and UI design
+📜 License
+This project is open-source and available for learning purposes.
